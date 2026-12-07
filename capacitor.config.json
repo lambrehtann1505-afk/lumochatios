@@ -1,6 +1,20 @@
 {
   "appId": "com.lumochat.app",
   "appName": "LumoChat",
-  "webDir": "www",
-  "ios": { "backgroundColor": "#000000", "contentInset": "never" }
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "ios": {
+    "scheme": "LumoChat",
+    "contentInset": "always",
+    "allowsLinkPreview": false,
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "Camera": {
+      "saveToGallery": true
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    }
+  }
 }
